@@ -10,7 +10,9 @@ Make patches for folders containing sub-directories and lots of files.
 - The size of the patch files depend on how efficiently the source files are chunked, and not the patcher itself.
 ## Usage
 #### For generating patch
-`python patch_gen.py old_dir new_dir patch_output`
+```
+python patch_gen.py old_dir new_dir patch_output
+```
 
 > `old_dir` is path of the *older version* of the directory of which the patch is to be made.
 > `new_dir` is path of the *new version* of the directory to which the patch is to be made.
@@ -18,7 +20,9 @@ Make patches for folders containing sub-directories and lots of files.
 
 *The files in the `old_dir` will be compared against the files in `new_dir` for creation of the patch*
 #### For applying the patch.
-`python patch_apply.py old_dir patch_dir output_dir`
+```
+python patch_apply.py old_dir patch_dir output_dir
+```
 > `old_dir` is the path of the *older version* of the directory on which the patch is to be applied.
 > `patch_dir` is the path of the patch directory, which contains the patch files for upgrading the older version to the new version.
 >`output_dir` is the final output directory path. 
