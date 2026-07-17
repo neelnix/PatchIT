@@ -8,6 +8,9 @@ Make patches for folders containing sub-directories and lots of files.
 - Make sure that either the xdelta executable is in the directory from where the script is being ran or the xdelta executable is in path, or else **xdelta not found error will be shown**.
 
 - The size of the patch files depend on how efficiently the source files are chunked, and not the patcher itself.
+
+- Always make sure that the paths passed into the scipt as args are enclosed in quotes.
+
 ## Usage
 #### For generating patch
 ```
